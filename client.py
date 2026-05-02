@@ -2,8 +2,9 @@ import socket
 import threading
 import sys
 
+
 def escutar_servidor(client_socket):
-    #Thread responsável por receber mensagem
+    # Thread responsável por receber mensagem
     while True:
         try:
             data = client_socket.recv(1024)
@@ -14,7 +15,11 @@ def escutar_servidor(client_socket):
         except:
             break
 
-address = input("Digite o endereço do servidor (deixe em branco para 'localhost'): ") or 'localhost'
+
+address = (
+    input("Digite o endereço do servidor (deixe em branco para 'localhost'): ")
+    or "localhost"
+)
 port = input("Digite a porta do servidor (deixe em branco para '10000'): ") or 10000
 nick = input("Digite seu nome: ")
 port = int(port)
@@ -26,8 +31,10 @@ try:
     # Enviando o nome para o servidor
     client.sendall(f"ID:{nick}".encode())
 
-    #Iniciando a Thread para ouvir o servidor
-    thread_escuta = threading.Thread(target=escutar_servidor, args=(client,), daemon=True)
+    # Iniciando a Thread para ouvir o servidor
+    thread_escuta = threading.Thread(
+        target=escutar_servidor, args=(client,), daemon=True
+    )
     thread_escuta.start()
 
     print(f"--- Bem-vindo ao Leilão, {nick}! ---")
@@ -35,7 +42,7 @@ try:
     while True:
         # Fica aguardando o Lance
         lance = input("cliente> ")
-        if lance.lower() == 'sair':
+        if lance.lower() == "sair":
             break
         client.sendall(f"{lance}\n".encode())
 

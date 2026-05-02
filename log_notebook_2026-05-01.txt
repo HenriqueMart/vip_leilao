@@ -1,0 +1,16 @@
+[20:19:41] INÍCIO DO LEILÃO: Item 'notebook' aberto por R$ 1000.0
+[20:30:39] INÍCIO DO LEILÃO: Item 'notebook' aberto por R$ 1000.0
+[20:31:46] LEILÃO ENCERRADO: Vencedor: Nenhum | Valor Final: R$ 1000.0
+[20:43:58] INÍCIO DO LEILÃO: Item 'notebook' aberto por R$ 500.0
+[20:47:40] ENTRADA: O participante 'luan' (IP: ('127.0.0.1', 51256)) conectou-se.
+[20:51:51] INÍCIO DO LEILÃO: Item 'notebook' aberto por R$ 1000.0
+[20:52:10] ENTRADA: O participante 'luan' (IP: ('127.0.0.1', 52818)) conectou-se.
+[20:56:26] INÍCIO DO LEILÃO: Item 'notebook' aberto por R$ 1000.0
+[20:57:18] ENTRADA: O participante 'luan' (IP: ('127.0.0.1', 40106)) conectou-se.
+[20:57:41] LANCE ACEITO: luan ofertou R$ 1011010.0 
+[20:58:25] ENTRADA: O participante 'livia' (IP: ('127.0.0.1', 34270)) conectou-se.
+[20:58:58] LANCE ACEITO: livia ofertou R$ 10000222.0 
+[20:59:03] LANCE ACEITO: luan ofertou R$ 50000000.0 
+[20:59:10] LANCE ACEITO: livia ofertou R$ 600000000.0 
+[20:59:35] LANCE ACEITO: livia ofertou R$ 8e+19 
+[21:06:38] LEILÃO ENCERRADO: Vencedor: livia | Valor Final: R$ 8e+19
